@@ -206,8 +206,7 @@ diagnose from.
 
 | # | The downstream result that triggered it | Which earlier decision it indicted | What you changed | What happened to the metric |
 |---|---|---|---|---|
-| 1 | *e.g.* worst-subject κ 0.14 vs. mean 0.61 | stage 2 — no per-recording normalisation | z-scored band powers within each recording | mean κ 0.61 → 0.59, **worst subject 0.14 → 0.38** — kept |
-| 2 |  |  |  |  |
+| R1 | Downstream classification of P1/P2 (row 6, 2026-11-16): P1 lowered within-subject mean macro-F1 from 0.802 to 0.528 (0/10 subjects improved) and P2 changed new-subject macro-F1 by −0.012 (≈1 SE); neither narrowed the within/new-subject gap (0.802 vs 0.158). | Stage 2, row 4 (2026-11-07): the decision to address the inter-subject amplitude differences found in the diagnostics with per-window RMS normalization. The result showed that normalizing each window removes the channel-amplitude information that distinguishes gestures, without removing the subject-level scale difference. | Went back to stage 2 and replaced per-window normalization with per-subject calibration (P3, row 8): one scale per channel and subject, computed from that subject's repetition 1 (simulated calibration, repetition index only, no labels). Plan and decision rule committed before evaluation. | New-subject (calibration setting) mean macro-F1 0.158 → 0.195 on repetitions 2–10, paired +0.037 (SE 0.014, 2.6 SE), 8/10 subjects improved; within-subject unchanged (0.812). The gap remains large, so amplitude scale explains only part of it. |
 
 ## Who did what
 
