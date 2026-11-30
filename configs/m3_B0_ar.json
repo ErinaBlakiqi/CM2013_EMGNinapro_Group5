@@ -1,0 +1,13 @@
+{
+  "name": "m3_B0_ar",
+  "description": "Comparison 3: B0 with AR(4) mean frequency instead of raw FFT. If comparison 1 or 2 was adopted, set 'features' to that choice before running.",
+  "windows": "calibration_split",
+  "cfg": {
+    "preprocess": "subject_calibration",
+    "features": "baseline",
+    "mnf": "ar",
+    "model": "default_rf",
+    "select": "none",
+    "seed": 0
+  }
+}

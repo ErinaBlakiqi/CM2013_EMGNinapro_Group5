@@ -1,0 +1,6 @@
+{
+  "name": "m5b_B0_linsvm",
+  "description": "Comparison 5b: B0 with linear SVM (C=1, balanced, scaler inside fold) instead of the default RF.",
+  "windows": "calibration_split",
+  "cfg": {"preprocess": "subject_calibration", "features": "baseline", "mnf": "fft", "model": "linear_svm", "select": "none", "seed": 0}
+}

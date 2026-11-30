@@ -1,0 +1,13 @@
+{
+  "name": "r3_relrms_identity",
+  "description": "Regression: Mostafa's relative RMS, identity, all windows. Expected within 0.816 / new 0.164.",
+  "windows": "all",
+  "cfg": {
+    "preprocess": "none",
+    "features": "relative_rms",
+    "mnf": "fft",
+    "model": "default_rf",
+    "select": "none",
+    "seed": 0
+  }
+}

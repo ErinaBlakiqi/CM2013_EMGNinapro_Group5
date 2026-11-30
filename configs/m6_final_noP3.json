@@ -1,0 +1,6 @@
+{
+  "name": "m6_final_noP3",
+  "description": "Comparison 6: final pipeline (B0) without P3 (identity preprocessing), same window set (reps 2-10 scored). Measures what calibration contributes to the final pipeline; reported as the no-calibration setting.",
+  "windows": "calibration_split",
+  "cfg": {"preprocess": "none", "features": "baseline", "mnf": "fft", "model": "default_rf", "select": "none", "seed": 0}
+}

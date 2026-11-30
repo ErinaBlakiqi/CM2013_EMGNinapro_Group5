@@ -44,6 +44,85 @@ def _win_features(win, fs=FS):
         feats += [mav, rms, wl, var, mnf]
     return feats
 
+# ---- merged pipeline: stage-3 options (features, spectral estimator) ----
+FEATURE_SETS = ("baseline", "baseline+iqr", "relative_rms")
+MNF_METHODS = ("fft", "ar")
+AR_ORDER = 4          # fixed a priori for 20-sample windows (not tuned)
+MODELS = ("default_rf", "tuned_rf", "linear_svm", "rbf_svm", "linear_svc_ovr")
+
+
+def ar_mean_frequency(windows, fs=FS, order=AR_ORDER, n_freq=129):
+    """Mean frequency per window and channel from a parametric AR(order) PSD.
+
+    windows: [n_windows, n_samples, n_channels]. For each window/channel the
+    mean is removed, the biased autocorrelation is computed, the Yule-Walker
+    equations give the AR coefficients a_1..a_p and noise variance s2, and the
+    PSD is P(f) = s2 / |1 - sum_k a_k exp(-j 2 pi f k / fs)|^2 on 0..fs/2.
+    Returns sum(f P) / sum(P), shape [n_windows, n_channels]. Uses only the
+    samples of the window itself (stateless, causal at window level).
+    A window with (near) zero variance gets mean frequency 0.
+    """
+    w = np.asarray(windows, dtype=float)
+    n, N, C = w.shape
+    x = w - w.mean(axis=1, keepdims=True)
+    x = np.transpose(x, (0, 2, 1)).reshape(n * C, N)              # [M, N]
+    r = np.stack([np.sum(x[:, :N - k] * x[:, k:], axis=1) / N
+                  for k in range(order + 1)], axis=1)             # [M, p+1]
+    mnf = np.zeros(n * C)
+    ok = r[:, 0] > 1e-20
+    if ok.any():
+        rr = r[ok]
+        idx = np.abs(np.subtract.outer(np.arange(order), np.arange(order)))
+        R = rr[:, idx]                                            # [m, p, p] Toeplitz
+        R = R + 1e-10 * rr[:, :1, None] * np.eye(order)           # tiny ridge for stability
+        a = np.linalg.solve(R, rr[:, 1:, None])[..., 0]           # [m, p]
+        s2 = np.maximum(rr[:, 0] - np.sum(a * rr[:, 1:], axis=1), 1e-30)
+        f = np.linspace(0.0, fs / 2.0, n_freq)
+        k = np.arange(1, order + 1)
+        E = np.exp(-2j * np.pi * np.outer(f, k) / fs)             # [F, p]
+        denom = np.abs(1.0 - a @ E.T) ** 2                        # [m, F]
+        P = s2[:, None] / np.maximum(denom, 1e-30)
+        mnf[ok] = (P @ f) / P.sum(axis=1)
+    return mnf.reshape(n, C)
+
+
+def build_model(name="default_rf", seed=0, imbalance="balanced",
+                threshold=0.5, smote_k=5):
+    """Stage 5 options. Every model is an sklearn Pipeline whose StandardScaler
+    is refit inside each training fold (clone() per fold), so no test data
+    reaches the scaler.
+      default_rf : the supplied baseline (200 trees, class_weight="balanced")
+      tuned_rf   : Vera's chosen setting (min_samples_leaf=10, max_depth=10,
+                   max_features="log2"), selected on S1-S10 before the merge
+      linear_svm : SVC(kernel="linear", C=1), balanced class weights
+      rbf_svm    : SVC(kernel="rbf", C=1, gamma="scale"), balanced class weights
+    """
+    if name in ("default_rf", "tuned_rf"):
+        model = default_baseline(seed=seed, imbalance=imbalance,
+                                 threshold=threshold, smote_k=smote_k)
+        if name == "tuned_rf":
+            model.set_params(clf__min_samples_leaf=10, clf__max_depth=10,
+                             clf__max_features="log2")
+        return model
+    if name == "linear_svc_ovr":
+    # Teammate's exploratory model (comparison 7): liblinear LinearSVC,
+    # one-vs-rest, squared hinge loss; same settings as his script.
+        from sklearn.pipeline import Pipeline
+        from sklearn.preprocessing import StandardScaler
+        from sklearn.svm import LinearSVC
+        return Pipeline([("scale", StandardScaler()),
+                        ("clf", LinearSVC(C=1.0, class_weight="balanced",
+                                        random_state=seed, max_iter=20000))])
+    if name in ("linear_svm", "rbf_svm"):
+        from sklearn.pipeline import Pipeline
+        from sklearn.preprocessing import StandardScaler
+        from sklearn.svm import SVC
+        kernel = {"linear": dict(kernel="linear"),
+                  "rbf": dict(kernel="rbf", gamma="scale")}[name.split("_")[0]]
+        return Pipeline([("scale", StandardScaler()),
+                         ("clf", SVC(C=1.0, class_weight="balanced", **kernel))])
+    raise ValueError(f"Unknown model {name!r}; choose from {MODELS}")
+
 #: Hold-out subjects (Ninapro DB1, 1-based). Never train, tune or select on them; predict them once
 #: at the end. See HOLDOUT_EVALUATION.md.
 HOLDOUT_SUBJECTS = (23, 24, 25, 26, 27)
@@ -77,7 +156,7 @@ class EMGNinaproTrack(TrackAdapter):
     #: spectrum, not integrated from a PSD, so there is no estimator to choose.
     #: Both menus are therefore refused rather than silently ignored; declare your
     #: own keys once you have implemented the stage that reads them.
-    SUPPORTED_CFG_KEYS = frozenset({"preprocess"})
+    SUPPORTED_CFG_KEYS = frozenset({"preprocess", "features", "mnf", "model"})
 
     CFG_KEY_HINTS = {
         "preprocess": "EMG's preprocess() is an identity stub. The stage-2 move that attacks this "
@@ -319,8 +398,36 @@ class EMGNinaproTrack(TrackAdapter):
         envelope smoothing, per-channel normalisation, and a wider window are all
         candidate improvements that belong partly in `preprocess()` — the window
         length in particular trades responsiveness against feature stability."""
-        X = [_win_features(w, rec.fs) for w in rec.epochs["emg"]]
-        return np.array(X), np.asarray(rec.labels), rec.group
+
+        cfg = cfg or {}
+        feature_set = cfg.get("features", "baseline")
+        mnf_method = cfg.get("mnf", "fft")
+        if feature_set not in FEATURE_SETS:
+            raise ValueError(f"Unknown features {feature_set!r}; choose from {FEATURE_SETS}")
+        if mnf_method not in MNF_METHODS:
+            raise ValueError(f"Unknown mnf {mnf_method!r}; choose from {MNF_METHODS}")
+
+        windows = np.asarray(rec.epochs["emg"])
+        # 50 baseline columns, per channel: MAV, RMS, WL, VAR, MNF
+        X = np.array([_win_features(w, rec.fs) for w in windows])
+
+        if mnf_method == "ar":
+            # Stage 3: replace the raw-|rFFT| mean frequency by the mean
+            # frequency of a parametric AR(4) PSD (Chapter 7: suits short segments).
+            X[:, 4::5] = ar_mean_frequency(windows, fs=rec.fs)
+
+        if feature_set == "relative_rms":
+            # Mostafa: replace the 10 RMS columns by each channel's share of the
+            # window's summed RMS (relative channel activation).
+            rms = X[:, 1::5]
+            total = rms.sum(axis=1, keepdims=True)
+            X[:, 1::5] = np.divide(rms, total, out=np.zeros_like(rms), where=total != 0)
+        elif feature_set == "baseline+iqr":
+            # Mostafa: append the interquartile range of each channel (10 columns).
+            q25, q75 = np.percentile(windows, [25, 75], axis=1, method="linear")
+            X = np.hstack([X, q75 - q25])
+
+        return X, np.asarray(rec.labels), rec.group
 
     def baseline(self, cfg=None):
         """Module 5 — the supplied random forest. `cfg["imbalance"]` selects how
@@ -335,10 +442,12 @@ class EMGNinaproTrack(TrackAdapter):
         optional `imbalanced-learn` package. Before you use it, ask what a point
         halfway between two of THIS track's epochs would physically be."""
         cfg = self._cfg(cfg)
-        return default_baseline(seed=int(cfg.get("seed", 0)),
-                                imbalance=cfg.get("imbalance", "balanced"),
-                                threshold=float(cfg.get("threshold", 0.5)),
-                                smote_k=int(cfg.get("smote_k", 5)))
+        # Merged pipeline: cfg["model"] selects the classifier (see build_model).
+        return build_model(cfg.get("model", "default_rf"),
+                           seed=int(cfg.get("seed", 0)),
+                           imbalance=cfg.get("imbalance", "balanced"),
+                           threshold=float(cfg.get("threshold", 0.5)),
+                           smote_k=int(cfg.get("smote_k", 5)))
 
     # ---- both evaluation modes ----
     def _build(self, recs, cfg=None):

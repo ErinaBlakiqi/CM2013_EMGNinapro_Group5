@@ -1,0 +1,13 @@
+{
+  "name": "m2_B0_relrms",
+  "description": "Comparison 2: B0 with relative RMS.",
+  "windows": "calibration_split",
+  "cfg": {
+    "preprocess": "subject_calibration",
+    "features": "relative_rms",
+    "mnf": "fft",
+    "model": "default_rf",
+    "select": "none",
+    "seed": 0
+  }
+}

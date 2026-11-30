@@ -1,0 +1,13 @@
+{
+  "name": "m4_B0_tunedrf",
+  "description": "Comparison 4: B0 with Vera's tuned RF (min_samples_leaf=10, max_depth=10, max_features=log2). Features and mnf unchanged because comparisons 1-3 adopted nothing.",
+  "windows": "calibration_split",
+  "cfg": {
+    "preprocess": "subject_calibration",
+    "features": "baseline",
+    "mnf": "fft",
+    "model": "tuned_rf",
+    "select": "none",
+    "seed": 0
+  }
+}

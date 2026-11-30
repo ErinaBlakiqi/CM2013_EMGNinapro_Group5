@@ -1,0 +1,6 @@
+{
+  "name": "m5a_B0_rbfsvm",
+  "description": "Comparison 5a: B0 with RBF SVM (C=1, gamma=scale, balanced, scaler inside fold) instead of the default RF.",
+  "windows": "calibration_split",
+  "cfg": {"preprocess": "subject_calibration", "features": "baseline", "mnf": "fft", "model": "rbf_svm", "select": "none", "seed": 0}
+}

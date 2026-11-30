@@ -1,0 +1,13 @@
+{
+  "name": "r6_linsvm_identity",
+  "description": "Regression: Vera's linear SVM, identity, all windows. Expected new-subject 0.175.",
+  "windows": "all",
+  "cfg": {
+    "preprocess": "none",
+    "features": "baseline",
+    "mnf": "fft",
+    "model": "linear_svm",
+    "select": "none",
+    "seed": 0
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "r4_tunedrf_identity",
+  "description": "Regression: Vera's tuned RF, identity, all windows. Expected new-subject 0.175.",
+  "windows": "all",
+  "cfg": {
+    "preprocess": "none",
+    "features": "baseline",
+    "mnf": "fft",
+    "model": "tuned_rf",
+    "select": "none",
+    "seed": 0
+  }
+}

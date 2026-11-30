@@ -1,0 +1,13 @@
+{
+  "name": "r2_iqr_identity",
+  "description": "Regression: Mostafa's IQR, identity, all windows. Expected within 0.799 / new 0.158.",
+  "windows": "all",
+  "cfg": {
+    "preprocess": "none",
+    "features": "baseline+iqr",
+    "mnf": "fft",
+    "model": "default_rf",
+    "select": "none",
+    "seed": 0
+  }
+}

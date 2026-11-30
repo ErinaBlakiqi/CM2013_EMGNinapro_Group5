@@ -1,0 +1,13 @@
+{
+  "name": "m0_B0",
+  "description": "B0 = P3 + 50 baseline features + default RF. Also regression: expected within 0.812 / new 0.195.",
+  "windows": "calibration_split",
+  "cfg": {
+    "preprocess": "subject_calibration",
+    "features": "baseline",
+    "mnf": "fft",
+    "model": "default_rf",
+    "select": "none",
+    "seed": 0
+  }
+}

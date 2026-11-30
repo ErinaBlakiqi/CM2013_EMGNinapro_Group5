@@ -1,0 +1,13 @@
+{
+  "name": "m1_B0_iqr",
+  "description": "Comparison 1: B0 + IQR features.",
+  "windows": "calibration_split",
+  "cfg": {
+    "preprocess": "subject_calibration",
+    "features": "baseline+iqr",
+    "mnf": "fft",
+    "model": "default_rf",
+    "select": "none",
+    "seed": 0
+  }
+}

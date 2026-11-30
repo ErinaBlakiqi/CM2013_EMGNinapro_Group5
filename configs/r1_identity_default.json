@@ -1,0 +1,13 @@
+{
+  "name": "r1_identity_default",
+  "description": "Regression: original baseline, all windows. Expected within 0.802 / new 0.158 (S1-S10).",
+  "windows": "all",
+  "cfg": {
+    "preprocess": "none",
+    "features": "baseline",
+    "mnf": "fft",
+    "model": "default_rf",
+    "select": "none",
+    "seed": 0
+  }
+}

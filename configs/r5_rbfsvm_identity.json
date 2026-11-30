@@ -1,0 +1,13 @@
+{
+  "name": "r5_rbfsvm_identity",
+  "description": "Regression: Vera's RBF SVM, identity, all windows. Expected new-subject 0.169.",
+  "windows": "all",
+  "cfg": {
+    "preprocess": "none",
+    "features": "baseline",
+    "mnf": "fft",
+    "model": "rbf_svm",
+    "select": "none",
+    "seed": 0
+  }
+}
