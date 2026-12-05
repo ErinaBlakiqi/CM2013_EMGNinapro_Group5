@@ -14,3 +14,5 @@ _cache_*.pkl
 
 # macOS files
 .DS_Store
+# Data lives outside the repo (~/cm2013_data); hold-out must never be committed
+data/

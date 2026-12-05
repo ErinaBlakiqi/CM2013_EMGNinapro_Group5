@@ -161,7 +161,7 @@ and those results are reported as the final cross-validated estimate.
 after `EXPECTED_SCORE.md` is committed.
 
 **Merge protocol:** written before any combined comparison and committed on
-2026-11-24 in [final_pipeline_plan.md](final_pipeline_plan.md) (evaluation
+2026-11-24 in [final_pipeline_plan.md](docs/final_pipeline_plan.md) (evaluation
 rules, decision rule, planned comparisons 1–6; comparison 7 added before it
 was run).
 
