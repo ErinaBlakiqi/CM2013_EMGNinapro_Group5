@@ -231,15 +231,17 @@ between iterations. Record what actually happened.
 
 ## Final numbers (fill in once, at the end)
 
+All from frozen commit `4c819dd`, training subjects S1–S22.
+
 | | Value | Under what split |
 |---|---|---|
-| Primary metric, development (mean + spread) |  |  |
-| Secondary metrics (macro-F1 / balanced accuracy / per-class recall) |  |  |
-| Held-out set — **scored once, never tuned against** |  |  |
-| Supplied baseline, same harness |  |  |
-| Yardstick from the dataset card (human ceiling / benchmark / chance) |  |  |
-| **Configurations compared** before settling (a number) |  | on DEV folds / on the evaluation folds — say which |
-| How option comparison was kept separate from final reporting |  | *e.g.* "separate DEV groups" / "budget of 6, fixed in advance" |
+| Primary metric, development (mean + spread) | Macro-F1 new-subject **0.261 ± 0.063** (range 0.075–0.346); within-subject **0.794 ± 0.049** (range 0.701–0.883) | New-subject: subject, leave-one-subject-out, 22 folds, all windows scored (calibration rule, config f3). Within-subject: repetition, grouped 5-fold |
+| Secondary metrics (macro-F1 / balanced accuracy / per-class recall) | New-subject: pooled macro-F1 0.269, Cohen's κ 0.207, balanced accuracy 0.275. Within-subject: pooled macro-F1 0.793, κ 0.775, balanced accuracy 0.793. Calibration setting (rep 1 not scored): new-subject 0.259 ± 0.064, pooled 0.267, κ 0.205. Per-class recall in `per_class_<mode>.csv` | Same splits as above |
+| Held-out set — **scored once, never tuned against** | Predicted once (`predictions.csv`), scored by the instructor; not scored by us. Expected score registered in `EXPECTED_SCORE.md` (commit `4352ea0`) | Subject: S23–S27, unseen |
+| Supplied baseline, same harness | New-subject 0.194 ± 0.056 (all windows), 0.195 ± 0.059 (reps 2–10); within-subject 0.794 ± 0.049 | Same splits as above (configs f4, f2) |
+| Yardstick from the dataset card (human ceiling / benchmark / chance) | Published within-subject ~0.75–0.90; card baseline within 0.78, new-subject 0.19 (5 subjects); no strong cross-subject ceiling; chance ≈ 0.083 (12 classes) | Card: within = leave-repetitions-out, new-subject = LOSO |
+| **Configurations compared** before settling (a number) | **33** | on DEV folds (S1–S10) |
+| How option comparison was kept separate from final reporting | Separate DEV groups: all 33 compared on S1–S10; final pipeline confirmed once on untouched S11–S22 (+0.081 new-subject, SE 0.007, 12/12 subjects improved); hold-out S23–S27 predicted once, after `EXPECTED_SCORE.md` was committed | DEV S1–S10 / confirmation S11–S22 / hold-out S23–S27 |
 
 *Grading: `CAPSTONE_REPORT_RUBRIC.md` (team, 30 pts) and `INDIVIDUAL_ASSESSMENT.md`
 (individual, 10 pts).*
