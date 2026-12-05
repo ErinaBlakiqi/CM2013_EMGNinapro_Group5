@@ -1,0 +1,14 @@
+{
+  "name": "f4_supplied_baseline_allwindows",
+  "description": "Supplied baseline exactly as given (= r1), all windows. Paired comparison partner for f3.",
+  "windows": "all",
+  "cfg": {
+    "preprocess": "none",
+    "features": "baseline",
+    "mnf": "fft",
+    "model": "default_rf",
+    "select": "none",
+    "seed": 0,
+    "loso_max_groups": 22
+  }
+}

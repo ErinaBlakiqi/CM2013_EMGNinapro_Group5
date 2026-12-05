@@ -292,17 +292,24 @@ class EMGNinaproTrack(TrackAdapter):
             before use. Uses no other subject and no labels.
 
         P1, P2 and P3 use an epsilon of 1e-8 for numerical stability.
-        Both operate independently on each window without fitting
-        statistics across subjects or recordings.
+        P1 and P2 operate independently on each window without fitting
+        statistics across subjects or recordings. P3 uses only the
+        subject's own calibration repetition (selected by repetition
+        index, never by label) and no other subject.
 
         All methods preserve the original recording data.
 
         Real-time considerations:
-            All methods use only samples within the current window.
-            P1 and P2 require the complete window before its
-            normalization factor can be calculated. They introduce
-            no future-window dependency, but their practical
-            latency must be considered in a streaming application.
+            The moving average, P1 and P2 use only samples within the
+            current window. P1 and P2 require the complete window before
+            their normalization factor can be calculated. They introduce
+            no future-window dependency, but their practical latency must
+            be considered in a streaming application.
+            P3 needs a calibration session before use; afterwards its
+            scale is a fixed constant per channel, so it adds no latency
+            and no future dependency. In this offline evaluation the
+            calibration is simulated: DB1 repetition 1 of each gesture
+            is spread across the recording rather than recorded first.
 
         No preprocessing method is assumed to improve
         classification performance without downstream evaluation.

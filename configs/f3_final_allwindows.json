@@ -1,0 +1,14 @@
+{
+  "name": "f3_final_allwindows",
+  "description": "FROZEN final pipeline scored on ALL windows (reps 1-10), P3 scale from each test subject's repetition 1: computed the same way as the hold-out is scored. Source of the EXPECTED_SCORE.md estimate.",
+  "windows": "all",
+  "cfg": {
+    "preprocess": "subject_calibration",
+    "features": "baseline",
+    "mnf": "fft",
+    "model": "default_rf",
+    "select": "none",
+    "seed": 0,
+    "loso_max_groups": 22
+  }
+}

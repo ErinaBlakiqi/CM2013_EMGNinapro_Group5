@@ -1,0 +1,14 @@
+{
+  "name": "f2_baseline_nocalibration",
+  "description": "Supplied baseline on the same windows as f1 (= m6_final_noP3): identity + 50 baseline features + default RF. No-calibration setting. Paired comparison partner for f1.",
+  "windows": "calibration_split",
+  "cfg": {
+    "preprocess": "none",
+    "features": "baseline",
+    "mnf": "fft",
+    "model": "default_rf",
+    "select": "none",
+    "seed": 0,
+    "loso_max_groups": 22
+  }
+}

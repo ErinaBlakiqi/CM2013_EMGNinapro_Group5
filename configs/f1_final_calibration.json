@@ -1,0 +1,14 @@
+{
+  "name": "f1_final_calibration",
+  "description": "FROZEN final pipeline (= m0_B0): P3 + 50 baseline features + FFT mean frequency + default RF, select none. Reps 2-10 scored (calibration setting). loso_max_groups=22 keeps leave-one-subject-out with 22 subjects (no effect for <=12 subjects).",
+  "windows": "calibration_split",
+  "cfg": {
+    "preprocess": "subject_calibration",
+    "features": "baseline",
+    "mnf": "fft",
+    "model": "default_rf",
+    "select": "none",
+    "seed": 0,
+    "loso_max_groups": 22
+  }
+}
