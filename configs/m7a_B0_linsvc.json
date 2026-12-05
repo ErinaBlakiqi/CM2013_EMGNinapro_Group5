@@ -1,0 +1,6 @@
+{
+  "name": "m7a_B0_linsvc",
+  "description": "Comparison 7a: B0 with LinearSVC (one-vs-rest, C=1, balanced, scaler inside fold) instead of the default RF. One change: model.",
+  "windows": "calibration_split",
+  "cfg": {"preprocess": "subject_calibration", "features": "baseline", "mnf": "fft", "model": "linear_svc_ovr", "select": "none", "seed": 0}
+}

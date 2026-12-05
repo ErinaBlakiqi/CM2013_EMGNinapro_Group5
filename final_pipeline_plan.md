@@ -48,3 +48,14 @@ features 3: RMS removal, IQR, relative RMS (Mostafa); Random Forest settings
 13 (Vera); SVM 2 (Vera). Total before the merge: 23. Reported openly because
 it exceeds the suggested 10–15; protected by the S1–S10 development set and
 the single confirmation run on S11–S22.
+
+**Comparison 7 (added 2026-11-26, before running it):** LinearSVC (one-vs-rest,
+C=1), a faster linear classifier than the SVC tested in comparison 5, and its
+combination with relative RMS. To test it one change at a time, two steps are
+registered:
+7a: B0 vs B0 with LinearSVC (model changed);
+7b: 7a vs 7a with relative RMS (features changed), also compared against B0.
+Each is judged with the same 2 SE rule on the same windows and folds. Both are
+run regardless of 7a's outcome, because relative RMS may interact with a linear
+model differently than with the Random Forest (comparison 2). These are the last
+configurations; nothing further will be added.
