@@ -1,0 +1,24 @@
+{
+  "predictions_file": "predictions.csv",
+  "predictions_commit": "3f96afd",
+  "scorer": "score_submission() from the course adapter",
+  "mode": "new-subject (model trained on S1-S22, hold-out S23-S27 unseen)",
+  "n_windows": 15015,
+  "pooled": {
+    "macro_f1": 0.315,
+    "cohens_kappa": 0.269,
+    "balanced_accuracy": 0.337,
+    "accuracy": 0.33
+  },
+  "subject_macro_f1": {
+    "S23": 0.3055,
+    "S24": 0.2398,
+    "S25": 0.4069,
+    "S26": 0.392,
+    "S27": 0.2141
+  },
+  "subject_macro_f1_mean": 0.3117,
+  "subject_macro_f1_sd": 0.087,
+  "summary": "mean macro_f1 0.312 (sd 0.087, range 0.214-0.407 across 5 subjects)",
+  "registered_expectation": "0.261 +/- 0.063 (EXPECTED_SCORE.md, commit 4352ea0)"
+}
