@@ -1,0 +1,8 @@
+Python 3.11.9 | numpy 2.2.6 | scikit-learn 1.7.2 | commit eb4dae1 (uncommitted changes!)
+Config: m2_B0_relrms  cfg={'preprocess': 'subject_calibration', 'features': 'relative_rms', 'mnf': 'fft', 'model': 'default_rf', 'select': 'none', 'seed': 0}  windows=calibration_split
+Subjects: ['S10', 'S1', 'S2', 'S3', 'S4', 'S5', 'S6', 'S7', 'S8', 'S9'] | scored windows: 24657
+
+New-subject setting: calibration (P3 scale from repetition 1, not scored; simulated)
+  within-subject (repetition-grouped CV)   subject-mean macro-F1 0.823 (SD 0.040, range 0.766-0.879) | pooled macro-F1 0.820, kappa 0.804, balanced acc 0.819
+  new-subject (leave-one-subject-out)      subject-mean macro-F1 0.195 (SD 0.070, range 0.064-0.282) | pooled macro-F1 0.200, kappa 0.134, balanced acc 0.208
+Saved results to /Users/erinablakiqi/cm2013_data/merged_results/S1-S10/m2_B0_relrms

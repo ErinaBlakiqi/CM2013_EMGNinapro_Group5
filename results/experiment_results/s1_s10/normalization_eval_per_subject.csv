@@ -1,0 +1,61 @@
+config,mode,subject,macro_f1,change_vs_baseline
+Baseline (identity),within_subject,S1,0.7811,0.0
+Baseline (identity),within_subject,S2,0.7758,0.0
+Baseline (identity),within_subject,S3,0.8826,0.0
+Baseline (identity),within_subject,S4,0.7419,0.0
+Baseline (identity),within_subject,S5,0.7596,0.0
+Baseline (identity),within_subject,S6,0.7757,0.0
+Baseline (identity),within_subject,S7,0.8619,0.0
+Baseline (identity),within_subject,S8,0.8248,0.0
+Baseline (identity),within_subject,S9,0.8047,0.0
+Baseline (identity),within_subject,S10,0.8097,0.0
+Baseline (identity),new_subject,S1,0.1843,0.0
+Baseline (identity),new_subject,S2,0.0874,0.0
+Baseline (identity),new_subject,S3,0.1788,0.0
+Baseline (identity),new_subject,S4,0.2229,0.0
+Baseline (identity),new_subject,S5,0.1917,0.0
+Baseline (identity),new_subject,S6,0.1522,0.0
+Baseline (identity),new_subject,S7,0.0632,0.0
+Baseline (identity),new_subject,S8,0.2499,0.0
+Baseline (identity),new_subject,S9,0.1047,0.0
+Baseline (identity),new_subject,S10,0.1457,0.0
+P1 per-channel window RMS,within_subject,S1,0.5278,-0.2532
+P1 per-channel window RMS,within_subject,S2,0.4306,-0.3452
+P1 per-channel window RMS,within_subject,S3,0.6303,-0.2523
+P1 per-channel window RMS,within_subject,S4,0.5222,-0.2197
+P1 per-channel window RMS,within_subject,S5,0.3949,-0.3647
+P1 per-channel window RMS,within_subject,S6,0.4831,-0.2927
+P1 per-channel window RMS,within_subject,S7,0.6367,-0.2252
+P1 per-channel window RMS,within_subject,S8,0.5458,-0.2789
+P1 per-channel window RMS,within_subject,S9,0.5925,-0.2121
+P1 per-channel window RMS,within_subject,S10,0.5176,-0.2922
+P1 per-channel window RMS,new_subject,S1,0.1663,-0.018
+P1 per-channel window RMS,new_subject,S2,0.0654,-0.022
+P1 per-channel window RMS,new_subject,S3,0.1749,-0.0038
+P1 per-channel window RMS,new_subject,S4,0.1451,-0.0778
+P1 per-channel window RMS,new_subject,S5,0.1613,-0.0304
+P1 per-channel window RMS,new_subject,S6,0.1119,-0.0403
+P1 per-channel window RMS,new_subject,S7,0.0737,0.0104
+P1 per-channel window RMS,new_subject,S8,0.1872,-0.0627
+P1 per-channel window RMS,new_subject,S9,0.0866,-0.0181
+P1 per-channel window RMS,new_subject,S10,0.1677,0.022
+P2 global window RMS,within_subject,S1,0.7766,-0.0045
+P2 global window RMS,within_subject,S2,0.785,0.0093
+P2 global window RMS,within_subject,S3,0.88,-0.0026
+P2 global window RMS,within_subject,S4,0.7438,0.0019
+P2 global window RMS,within_subject,S5,0.7712,0.0116
+P2 global window RMS,within_subject,S6,0.7677,-0.008
+P2 global window RMS,within_subject,S7,0.8567,-0.0051
+P2 global window RMS,within_subject,S8,0.8547,0.03
+P2 global window RMS,within_subject,S9,0.7945,-0.0102
+P2 global window RMS,within_subject,S10,0.8271,0.0174
+P2 global window RMS,new_subject,S1,0.1548,-0.0296
+P2 global window RMS,new_subject,S2,0.0538,-0.0336
+P2 global window RMS,new_subject,S3,0.1945,0.0158
+P2 global window RMS,new_subject,S4,0.17,-0.0529
+P2 global window RMS,new_subject,S5,0.1631,-0.0285
+P2 global window RMS,new_subject,S6,0.1597,0.0075
+P2 global window RMS,new_subject,S7,0.1137,0.0504
+P2 global window RMS,new_subject,S8,0.2597,0.0098
+P2 global window RMS,new_subject,S9,0.0908,-0.0139
+P2 global window RMS,new_subject,S10,0.1057,-0.04

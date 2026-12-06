@@ -1,0 +1,29 @@
+Python 3.11.9 | numpy 2.2.6 | scikit-learn 1.7.2
+Development subjects: ['S1', 'S2', 'S3', 'S4', 'S5', 'S6', 'S7', 'S8', 'S9', 'S10']
+Windows: 27575
+
+Running Baseline (identity) with cfg={'preprocess': 'none', 'select': 'none', 'seed': 0} ...
+  within_subject: pooled macro-F1 0.799, kappa 0.781, balanced acc 0.799
+    mean macro_f1 0.802 (sd 0.045, range 0.742-0.883 across 10 subjects)
+  new_subject: pooled macro-F1 0.185, kappa 0.116, balanced acc 0.190
+    mean macro_f1 0.158 (sd 0.060, range 0.063-0.250 across 10 subjects)
+
+Running P1 per-channel window RMS with cfg={'preprocess': 'rms_per_channel', 'select': 'none', 'seed': 0} ...
+  within_subject: pooled macro-F1 0.533, kappa 0.493, balanced acc 0.534
+    mean macro_f1 0.528 (sd 0.079, range 0.395-0.637 across 10 subjects)
+  new_subject: pooled macro-F1 0.147, kappa 0.073, balanced acc 0.150
+    mean macro_f1 0.134 (sd 0.046, range 0.065-0.187 across 10 subjects)
+
+Running P2 global window RMS with cfg={'preprocess': 'rms_global', 'select': 'none', 'seed': 0} ...
+  within_subject: pooled macro-F1 0.803, kappa 0.785, balanced acc 0.802
+    mean macro_f1 0.806 (sd 0.046, range 0.744-0.880 across 10 subjects)
+  new_subject: pooled macro-F1 0.173, kappa 0.102, balanced acc 0.178
+    mean macro_f1 0.147 (sd 0.058, range 0.054-0.260 across 10 subjects)
+
+Paired per-subject change in macro-F1 vs baseline
+  P1 per-channel window RMS    within_subject  mean -0.2736 (sd 0.0517); improved 0/10
+  P1 per-channel window RMS    new_subject     mean -0.0241 (sd 0.0307); improved 2/10
+  P2 global window RMS         within_subject  mean +0.0040 (sd 0.0129); improved 5/10
+  P2 global window RMS         new_subject     mean -0.0115 (sd 0.0317); improved 4/10
+Saved /Users/erinablakiqi/cm2013_data/experiment_results/s1_s10/normalization_eval_summary.csv
+Saved /Users/erinablakiqi/cm2013_data/experiment_results/s1_s10/normalization_eval_per_subject.csv

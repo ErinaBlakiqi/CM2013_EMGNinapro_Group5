@@ -1,0 +1,15 @@
+Development subjects: ['S1', 'S2', 'S3', 'S4', 'S5', 'S6', 'S7', 'S8', 'S9', 'S10']
+
+Share of total power per band (median over subjects and channels):
+   0-2  Hz:  89.444 %  (max over subjects/channels 94.928 %)
+   2-5  Hz:   5.539 %  (max over subjects/channels 31.837 %)
+   5-10 Hz:   2.818 %  (max over subjects/channels 26.827 %)
+  10-25 Hz:   1.410 %  (max over subjects/channels 22.258 %)
+  25-45 Hz:   0.117 %  (max over subjects/channels 8.578 %)
+  45-50 Hz:   0.010 %  (max over subjects/channels 1.563 %)
+
+Peak test near 50 Hz: max PSD in 49-50 Hz / median PSD in 40-48 Hz = median 0.92, max 4.36 (over subjects and channels)
+  (a powerline peak would give a ratio far above 1, e.g. >10)
+
+Saved /Users/erinablakiqi/cm2013_data/experiment_results/s1_s10/spectrum_check.png
+Saved /Users/erinablakiqi/cm2013_data/experiment_results/s1_s10/spectrum_check.csv

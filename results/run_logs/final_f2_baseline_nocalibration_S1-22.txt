@@ -1,0 +1,8 @@
+Python 3.11.9 | numpy 2.2.6 | scikit-learn 1.7.2 | commit 4c819dd 
+Config: f2_baseline_nocalibration  cfg={'preprocess': 'none', 'features': 'baseline', 'mnf': 'fft', 'model': 'default_rf', 'select': 'none', 'seed': 0, 'loso_max_groups': 22}  windows=calibration_split
+Subjects: ['S10', 'S11', 'S12', 'S13', 'S14', 'S15', 'S16', 'S17', 'S18', 'S19', 'S1', 'S20', 'S21', 'S22', 'S2', 'S3', 'S4', 'S5', 'S6', 'S7', 'S8', 'S9'] | scored windows: 53976
+
+New-subject setting: no calibration (nothing beyond the window)
+  within-subject (repetition-grouped CV)   subject-mean macro-F1 0.809 (SD 0.050, range 0.717-0.896) | pooled macro-F1 0.807, kappa 0.790, balanced acc 0.807
+  new-subject (leave-one-subject-out)      subject-mean macro-F1 0.195 (SD 0.059, range 0.083-0.277) | pooled macro-F1 0.212, kappa 0.145, balanced acc 0.216
+Saved results to /Users/erinablakiqi/cm2013_data/merged_results/S1-S22/f2_baseline_nocalibration

@@ -1,0 +1,368 @@
+Python 3.11.9 | numpy 2.2.6 | scikit-learn 1.7.2 | commit eb4dae1 (uncommitted changes!)
+Config: m7b_B0_linsvc_relrms  cfg={'preprocess': 'subject_calibration', 'features': 'relative_rms', 'mnf': 'fft', 'model': 'linear_svc_ovr', 'select': 'none', 'seed': 0}  windows=calibration_split
+Subjects: ['S10', 'S1', 'S2', 'S3', 'S4', 'S5', 'S6', 'S7', 'S8', 'S9'] | scored windows: 24657
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+/Users/erinablakiqi/Downloads/CM2013_EMGNinapro_Group5/.venv/lib/python3.11/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+
+New-subject setting: calibration (P3 scale from repetition 1, not scored; simulated)
+  within-subject (repetition-grouped CV)   subject-mean macro-F1 0.798 (SD 0.048, range 0.734-0.860) | pooled macro-F1 0.795, kappa 0.777, balanced acc 0.795
+  new-subject (leave-one-subject-out)      subject-mean macro-F1 0.208 (SD 0.074, range 0.046-0.310) | pooled macro-F1 0.217, kappa 0.155, balanced acc 0.227
+Saved results to /Users/erinablakiqi/cm2013_data/merged_results/S1-S10/m7b_B0_linsvc_relrms

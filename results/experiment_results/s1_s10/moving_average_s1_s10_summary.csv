@@ -1,0 +1,5 @@
+config,mode,pooled_macro_f1,pooled_cohens_kappa,pooled_balanced_accuracy,pooled_accuracy,subject_mean_macro_f1,subject_sd_macro_f1,subject_min_macro_f1,subject_max_macro_f1
+Baseline (identity),within_subject,0.799,0.781,0.799,0.799,0.8018,0.0446,0.7419,0.8826
+Baseline (identity),new_subject,0.185,0.116,0.19,0.19,0.1581,0.0595,0.0632,0.2499
+Moving average (3-sample causal),within_subject,0.797,0.779,0.797,0.798,0.7995,0.0428,0.7425,0.8738
+Moving average (3-sample causal),new_subject,0.187,0.119,0.192,0.192,0.1594,0.0627,0.0619,0.2544

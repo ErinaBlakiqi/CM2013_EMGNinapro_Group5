@@ -1,0 +1,20 @@
+Development subjects: ['S1', 'S2', 'S3', 'S4', 'S5', 'S6', 'S7', 'S8', 'S9', 'S10']
+Windows: 27575
+
+Running Baseline (identity) with cfg={'preprocess': 'none', 'select': 'none', 'seed': 0} ...
+  within_subject: pooled macro-F1 0.799, kappa 0.781, balanced acc 0.799
+    mean macro_f1 0.802 (sd 0.045, range 0.742-0.883 across 10 subjects)
+  new_subject: pooled macro-F1 0.185, kappa 0.116, balanced acc 0.190
+    mean macro_f1 0.158 (sd 0.060, range 0.063-0.250 across 10 subjects)
+
+Running Moving average (3-sample causal) with cfg={'preprocess': 'moving_average', 'select': 'none', 'seed': 0} ...
+  within_subject: pooled macro-F1 0.797, kappa 0.779, balanced acc 0.797
+    mean macro_f1 0.799 (sd 0.043, range 0.742-0.874 across 10 subjects)
+  new_subject: pooled macro-F1 0.187, kappa 0.119, balanced acc 0.192
+    mean macro_f1 0.159 (sd 0.063, range 0.062-0.254 across 10 subjects)
+
+Paired per-subject change in macro-F1, moving average vs baseline (same folds)
+  within_subject  mean -0.0023 (sd 0.0043, SE 0.0014, mean/SE -1.65); improved 5/10, worse 5/10
+  new_subject     mean +0.0013 (sd 0.0049, SE 0.0016, mean/SE +0.85); improved 5/10, worse 5/10
+Saved /Users/erinablakiqi/cm2013_data/experiment_results/s1_s10/moving_average_s1_s10_summary.csv
+Saved /Users/erinablakiqi/cm2013_data/experiment_results/s1_s10/moving_average_s1_s10_per_subject.csv

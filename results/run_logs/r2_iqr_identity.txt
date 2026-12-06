@@ -1,0 +1,8 @@
+Python 3.11.9 | numpy 2.2.6 | scikit-learn 1.7.2 | commit eb4dae1 (uncommitted changes!)
+Config: r2_iqr_identity  cfg={'preprocess': 'none', 'features': 'baseline+iqr', 'mnf': 'fft', 'model': 'default_rf', 'select': 'none', 'seed': 0}  windows=all
+Subjects: ['S10', 'S1', 'S2', 'S3', 'S4', 'S5', 'S6', 'S7', 'S8', 'S9'] | scored windows: 27575
+
+New-subject setting: no calibration (nothing beyond the window)
+  within-subject (repetition-grouped CV)   subject-mean macro-F1 0.798 (SD 0.043, range 0.735-0.870) | pooled macro-F1 0.795, kappa 0.777, balanced acc 0.795
+  new-subject (leave-one-subject-out)      subject-mean macro-F1 0.159 (SD 0.062, range 0.068-0.266) | pooled macro-F1 0.184, kappa 0.116, balanced acc 0.190
+Saved results to /Users/erinablakiqi/cm2013_data/merged_results/S1-S10/r2_iqr_identity

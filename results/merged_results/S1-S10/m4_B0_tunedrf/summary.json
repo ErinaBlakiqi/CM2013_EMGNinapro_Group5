@@ -1,0 +1,65 @@
+{
+  "config": "m4_B0_tunedrf",
+  "cfg": {
+    "preprocess": "subject_calibration",
+    "features": "baseline",
+    "mnf": "fft",
+    "model": "tuned_rf",
+    "select": "none",
+    "seed": 0
+  },
+  "windows": "calibration_split",
+  "subjects": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "S8",
+    "S9",
+    "S10"
+  ],
+  "n_scored_windows": 24657,
+  "new_subject_setting": "calibration (P3 scale from repetition 1, not scored; simulated)",
+  "git_commit": "eb4dae1",
+  "uncommitted_changes": true,
+  "python": "3.11.9",
+  "numpy": "2.2.6",
+  "scikit_learn": "1.7.2",
+  "modes": {
+    "within_subject": {
+      "label": "within-subject (repetition-grouped CV)",
+      "pooled": {
+        "macro_f1": 0.779,
+        "cohens_kappa": 0.759,
+        "balanced_accuracy": 0.779,
+        "accuracy": 0.78
+      },
+      "subject_macro_f1": {
+        "mean": 0.7823,
+        "std": 0.0452,
+        "min": 0.7309,
+        "max": 0.8573
+      },
+      "summary_text": "mean macro_f1 0.782 (sd 0.045, range 0.731-0.857 across 10 subjects)"
+    },
+    "new_subject": {
+      "label": "new-subject (leave-one-subject-out); calibration (P3 scale from repetition 1, not scored; simulated)",
+      "pooled": {
+        "macro_f1": 0.206,
+        "cohens_kappa": 0.149,
+        "balanced_accuracy": 0.221,
+        "accuracy": 0.22
+      },
+      "subject_macro_f1": {
+        "mean": 0.1988,
+        "std": 0.0724,
+        "min": 0.0671,
+        "max": 0.2839
+      },
+      "summary_text": "mean macro_f1 0.199 (sd 0.072, range 0.067-0.284 across 10 subjects)"
+    }
+  }
+}

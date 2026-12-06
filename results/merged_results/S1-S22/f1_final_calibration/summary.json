@@ -1,0 +1,78 @@
+{
+  "config": "f1_final_calibration",
+  "cfg": {
+    "preprocess": "subject_calibration",
+    "features": "baseline",
+    "mnf": "fft",
+    "model": "default_rf",
+    "select": "none",
+    "seed": 0,
+    "loso_max_groups": 22
+  },
+  "windows": "calibration_split",
+  "subjects": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "S8",
+    "S9",
+    "S10",
+    "S11",
+    "S12",
+    "S13",
+    "S14",
+    "S15",
+    "S16",
+    "S17",
+    "S18",
+    "S19",
+    "S20",
+    "S21",
+    "S22"
+  ],
+  "n_scored_windows": 53976,
+  "new_subject_setting": "calibration (P3 scale from repetition 1, not scored; simulated)",
+  "git_commit": "4c819dd",
+  "uncommitted_changes": false,
+  "python": "3.11.9",
+  "numpy": "2.2.6",
+  "scikit_learn": "1.7.2",
+  "modes": {
+    "within_subject": {
+      "label": "within-subject (repetition-grouped CV)",
+      "pooled": {
+        "macro_f1": 0.807,
+        "cohens_kappa": 0.79,
+        "balanced_accuracy": 0.807,
+        "accuracy": 0.808
+      },
+      "subject_macro_f1": {
+        "mean": 0.8093,
+        "std": 0.0496,
+        "min": 0.7171,
+        "max": 0.8958
+      },
+      "summary_text": "mean macro_f1 0.809 (sd 0.050, range 0.717-0.896 across 22 subjects)"
+    },
+    "new_subject": {
+      "label": "new-subject (leave-one-subject-out); calibration (P3 scale from repetition 1, not scored; simulated)",
+      "pooled": {
+        "macro_f1": 0.267,
+        "cohens_kappa": 0.205,
+        "balanced_accuracy": 0.273,
+        "accuracy": 0.271
+      },
+      "subject_macro_f1": {
+        "mean": 0.259,
+        "std": 0.0643,
+        "min": 0.0665,
+        "max": 0.3529
+      },
+      "summary_text": "mean macro_f1 0.259 (sd 0.064, range 0.067-0.353 across 22 subjects)"
+    }
+  }
+}

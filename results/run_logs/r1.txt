@@ -1,0 +1,8 @@
+Python 3.11.9 | numpy 2.2.6 | scikit-learn 1.7.2 | commit a09360b (uncommitted changes!)
+Config: r1_identity_default  cfg={'preprocess': 'none', 'features': 'baseline', 'mnf': 'fft', 'model': 'default_rf', 'select': 'none', 'seed': 0}  windows=all
+Subjects: ['S10', 'S1', 'S2', 'S3', 'S4', 'S5', 'S6', 'S7', 'S8', 'S9'] | scored windows: 27575
+
+New-subject setting: no calibration (nothing beyond the window)
+  within-subject (repetition-grouped CV)   subject-mean macro-F1 0.802 (SD 0.045, range 0.742-0.883) | pooled macro-F1 0.799, kappa 0.781, balanced acc 0.799
+  new-subject (leave-one-subject-out)      subject-mean macro-F1 0.158 (SD 0.059, range 0.063-0.250) | pooled macro-F1 0.185, kappa 0.116, balanced acc 0.190
+Saved results to /Users/erinablakiqi/cm2013_data/merged_results/S1-S10/r1_identity_default

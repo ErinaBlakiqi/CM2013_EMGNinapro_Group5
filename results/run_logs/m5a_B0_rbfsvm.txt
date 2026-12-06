@@ -1,0 +1,8 @@
+Python 3.11.9 | numpy 2.2.6 | scikit-learn 1.7.2 | commit eb4dae1 (uncommitted changes!)
+Config: m5a_B0_rbfsvm  cfg={'preprocess': 'subject_calibration', 'features': 'baseline', 'mnf': 'fft', 'model': 'rbf_svm', 'select': 'none', 'seed': 0}  windows=calibration_split
+Subjects: ['S10', 'S1', 'S2', 'S3', 'S4', 'S5', 'S6', 'S7', 'S8', 'S9'] | scored windows: 24657
+
+New-subject setting: calibration (P3 scale from repetition 1, not scored; simulated)
+  within-subject (repetition-grouped CV)   subject-mean macro-F1 0.769 (SD 0.042, range 0.699-0.840) | pooled macro-F1 0.764, kappa 0.742, balanced acc 0.763
+  new-subject (leave-one-subject-out)      subject-mean macro-F1 0.194 (SD 0.070, range 0.061-0.271) | pooled macro-F1 0.203, kappa 0.136, balanced acc 0.208
+Saved results to /Users/erinablakiqi/cm2013_data/merged_results/S1-S10/m5a_B0_rbfsvm

@@ -1,0 +1,26 @@
+P3 correctness tests: 8/8 PASSED
+Development subjects: ['S1', 'S2', 'S3', 'S4', 'S5', 'S6', 'S7', 'S8', 'S9', 'S10']
+Windows: 27575
+Windows used for training/scoring (calibration repetition removed): 24657 | calibration windows set aside: 2918
+Calibration scale per channel, across subjects: min [0.0029 0.0694 0.0371 0.004  0.0062 0.0181 0.0603 0.088  0.1309 0.0901] 
+                                                max [0.9614 0.5614 0.7752 0.3875 0.1144 0.5444 2.0143 1.1314 0.9367 0.7597]
+
+Running Baseline (identity), reps 2-10 with cfg={'preprocess': 'none', 'select': 'none', 'seed': 0} ...
+  within_subject: pooled macro-F1 0.809, kappa 0.792, balanced acc 0.808
+    mean macro_f1 0.812 (sd 0.041, range 0.759-0.875 across 10 subjects)
+  new_subject: pooled macro-F1 0.185, kappa 0.118, balanced acc 0.192
+    mean macro_f1 0.158 (sd 0.063, range 0.073-0.262 across 10 subjects)
+
+Running P3 subject calibration, reps 2-10 with cfg={'preprocess': 'subject_calibration', 'select': 'none', 'seed': 0} ...
+  within_subject: pooled macro-F1 0.809, kappa 0.792, balanced acc 0.808
+    mean macro_f1 0.812 (sd 0.041, range 0.759-0.875 across 10 subjects)
+  new_subject: pooled macro-F1 0.201, kappa 0.138, balanced acc 0.210
+    mean macro_f1 0.195 (sd 0.067, range 0.073-0.260 across 10 subjects)
+
+Paired per-subject change in macro-F1, P3 vs baseline (same windows, same folds)
+  within_subject  mean +0.0001 (sd 0.0002, SE 0.0000, mean/SE +1.20); improved 2/10, worse 0/10
+  new_subject     mean +0.0367 (sd 0.0443, SE 0.0140, mean/SE +2.62); improved 8/10, worse 2/10
+  within_subject per subject: {'S1': 0.0, 'S2': 0.0, 'S3': 0.0, 'S4': 0.0001, 'S5': 0.0, 'S6': 0.0, 'S7': 0.0, 'S8': 0.0, 'S9': 0.0, 'S10': 0.0005}
+  new_subject per subject: {'S1': 0.0739, 'S2': 0.0003, 'S3': 0.0739, 'S4': -0.0292, 'S5': 0.0585, 'S6': 0.0311, 'S7': 0.0014, 'S8': -0.0123, 'S9': 0.1, 'S10': 0.0693}
+Saved /Users/erinablakiqi/cm2013_data/experiment_results/s1_s10/p3_eval_summary.csv
+Saved /Users/erinablakiqi/cm2013_data/experiment_results/s1_s10/p3_eval_per_subject.csv

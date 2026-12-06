@@ -1,0 +1,29 @@
+Development subjects: ['S1', 'S2', 'S3', 'S4', 'S5', 'S6', 'S7', 'S8', 'S9', 'S10']
+Windows: 27575
+
+Running baseline with cfg={'preprocess': 'none', 'select': 'none', 'seed': 0} ...
+  within_subject: pooled macro-F1 0.7990, subject-mean macro-F1 0.8018, kappa 0.7810
+  new_subject: pooled macro-F1 0.1850, subject-mean macro-F1 0.1581, kappa 0.1160
+
+Running baseline with cfg={'preprocess': 'none', 'select': 'none', 'seed': 1} ...
+  within_subject: pooled macro-F1 0.7990, subject-mean macro-F1 0.8014, kappa 0.7810
+  new_subject: pooled macro-F1 0.1860, subject-mean macro-F1 0.1597, kappa 0.1170
+
+Running baseline with cfg={'preprocess': 'none', 'select': 'none', 'seed': 2} ...
+  within_subject: pooled macro-F1 0.7980, subject-mean macro-F1 0.8009, kappa 0.7810
+  new_subject: pooled macro-F1 0.1860, subject-mean macro-F1 0.1597, kappa 0.1180
+
+Running baseline with cfg={'preprocess': 'none', 'select': 'none', 'seed': 3} ...
+  within_subject: pooled macro-F1 0.7990, subject-mean macro-F1 0.8017, kappa 0.7810
+  new_subject: pooled macro-F1 0.1830, subject-mean macro-F1 0.1591, kappa 0.1150
+
+Running baseline with cfg={'preprocess': 'none', 'select': 'none', 'seed': 4} ...
+  within_subject: pooled macro-F1 0.7990, subject-mean macro-F1 0.8021, kappa 0.7820
+  new_subject: pooled macro-F1 0.1830, subject-mean macro-F1 0.1566, kappa 0.1140
+
+Seed-to-seed variation of the unchanged baseline (5 seeds, same folds)
+  within_subject  pooled_macro_f1        mean 0.7988  sd 0.0004  range 0.7980-0.7990  (max-min 0.0010)
+  within_subject  subject_mean_macro_f1  mean 0.8016  sd 0.0005  range 0.8009-0.8021  (max-min 0.0012)
+  new_subject     pooled_macro_f1        mean 0.1846  sd 0.0015  range 0.1830-0.1860  (max-min 0.0030)
+  new_subject     subject_mean_macro_f1  mean 0.1586  sd 0.0013  range 0.1566-0.1597  (max-min 0.0031)
+Saved /Users/erinablakiqi/cm2013_data/experiment_results/s1_s10/seed_noise_summary.csv

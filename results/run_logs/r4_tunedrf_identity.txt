@@ -1,0 +1,8 @@
+Python 3.11.9 | numpy 2.2.6 | scikit-learn 1.7.2 | commit eb4dae1 (uncommitted changes!)
+Config: r4_tunedrf_identity  cfg={'preprocess': 'none', 'features': 'baseline', 'mnf': 'fft', 'model': 'tuned_rf', 'select': 'none', 'seed': 0}  windows=all
+Subjects: ['S10', 'S1', 'S2', 'S3', 'S4', 'S5', 'S6', 'S7', 'S8', 'S9'] | scored windows: 27575
+
+New-subject setting: no calibration (nothing beyond the window)
+  within-subject (repetition-grouped CV)   subject-mean macro-F1 0.775 (SD 0.049, range 0.716-0.851) | pooled macro-F1 0.771, kappa 0.751, balanced acc 0.772
+  new-subject (leave-one-subject-out)      subject-mean macro-F1 0.174 (SD 0.065, range 0.088-0.275) | pooled macro-F1 0.199, kappa 0.134, balanced acc 0.207
+Saved results to /Users/erinablakiqi/cm2013_data/merged_results/S1-S10/r4_tunedrf_identity

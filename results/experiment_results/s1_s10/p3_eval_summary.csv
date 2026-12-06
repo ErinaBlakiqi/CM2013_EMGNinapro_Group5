@@ -1,0 +1,5 @@
+config,mode,pooled_macro_f1,pooled_cohens_kappa,pooled_balanced_accuracy,pooled_accuracy,subject_mean_macro_f1,subject_sd_macro_f1,subject_min_macro_f1,subject_max_macro_f1
+"Baseline (identity), reps 2-10",within_subject,0.809,0.792,0.808,0.809,0.812,0.0411,0.7589,0.8751
+"Baseline (identity), reps 2-10",new_subject,0.185,0.118,0.192,0.192,0.1582,0.063,0.0725,0.2624
+"P3 subject calibration, reps 2-10",within_subject,0.809,0.792,0.808,0.809,0.8121,0.0411,0.759,0.8751
+"P3 subject calibration, reps 2-10",new_subject,0.201,0.138,0.21,0.21,0.1949,0.0673,0.0729,0.26

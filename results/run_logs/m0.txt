@@ -1,0 +1,8 @@
+Python 3.11.9 | numpy 2.2.6 | scikit-learn 1.7.2 | commit a09360b (uncommitted changes!)
+Config: m0_B0  cfg={'preprocess': 'subject_calibration', 'features': 'baseline', 'mnf': 'fft', 'model': 'default_rf', 'select': 'none', 'seed': 0}  windows=calibration_split
+Subjects: ['S10', 'S1', 'S2', 'S3', 'S4', 'S5', 'S6', 'S7', 'S8', 'S9'] | scored windows: 24657
+
+New-subject setting: calibration (P3 scale from repetition 1, not scored; simulated)
+  within-subject (repetition-grouped CV)   subject-mean macro-F1 0.812 (SD 0.041, range 0.759-0.875) | pooled macro-F1 0.809, kappa 0.792, balanced acc 0.808
+  new-subject (leave-one-subject-out)      subject-mean macro-F1 0.195 (SD 0.067, range 0.073-0.260) | pooled macro-F1 0.201, kappa 0.138, balanced acc 0.210
+Saved results to /Users/erinablakiqi/cm2013_data/merged_results/S1-S10/m0_B0

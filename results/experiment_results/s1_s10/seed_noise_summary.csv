@@ -1,0 +1,11 @@
+seed,mode,pooled_macro_f1,subject_mean_macro_f1,pooled_cohens_kappa
+0,within_subject,0.799,0.8018,0.781
+0,new_subject,0.185,0.1581,0.116
+1,within_subject,0.799,0.8014,0.781
+1,new_subject,0.186,0.1597,0.117
+2,within_subject,0.798,0.8009,0.781
+2,new_subject,0.186,0.1597,0.118
+3,within_subject,0.799,0.8017,0.781
+3,new_subject,0.183,0.1591,0.115
+4,within_subject,0.799,0.8021,0.782
+4,new_subject,0.183,0.1566,0.114

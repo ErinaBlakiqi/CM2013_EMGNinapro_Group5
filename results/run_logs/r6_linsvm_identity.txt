@@ -1,0 +1,8 @@
+Python 3.11.9 | numpy 2.2.6 | scikit-learn 1.7.2 | commit eb4dae1 (uncommitted changes!)
+Config: r6_linsvm_identity  cfg={'preprocess': 'none', 'features': 'baseline', 'mnf': 'fft', 'model': 'linear_svm', 'select': 'none', 'seed': 0}  windows=all
+Subjects: ['S10', 'S1', 'S2', 'S3', 'S4', 'S5', 'S6', 'S7', 'S8', 'S9'] | scored windows: 27575
+
+New-subject setting: no calibration (nothing beyond the window)
+  within-subject (repetition-grouped CV)   subject-mean macro-F1 0.774 (SD 0.043, range 0.721-0.839) | pooled macro-F1 0.772, kappa 0.752, balanced acc 0.772
+  new-subject (leave-one-subject-out)      subject-mean macro-F1 0.173 (SD 0.065, range 0.036-0.270) | pooled macro-F1 0.207, kappa 0.135, balanced acc 0.206
+Saved results to /Users/erinablakiqi/cm2013_data/merged_results/S1-S10/r6_linsvm_identity
