@@ -87,6 +87,16 @@ into a separate folder outside the repository (only if they are not there yet), 
 labels are never read. It refuses to run if `EXPECTED_SCORE.md` is not committed or the code
 has uncommitted changes.
 
+**Hold-out score** (optional self-scoring, run once, after `predictions.csv` is committed):
+
+```bash
+python score_holdout.py --holdout-dir ~/cm2013_data/holdout --pred predictions.csv
+```
+
+It scores the committed `predictions.csv` with the course's `score_submission()` and saves the
+result to `holdout_score.json`. It fits nothing and refuses to run if `predictions.csv` is not
+committed or has changed.
+
 ## Pipeline stages
 
 | Stage | Where |
@@ -125,6 +135,7 @@ adapter.py, report.py   course scaffold (evaluation harness, metrics)
 run_pipeline.py         entry point: one config, both modes, full metric panel
 compare_results.py      paired comparison of two saved runs
 make_submission.py      hold-out predictions.csv
+score_holdout.py        one-time scoring of predictions.csv (result: holdout_score.json)
 configs/                every configuration in RESULTS.md (r* = regression checks,
                         m* = merge comparisons, f* = frozen final runs)
 experiments/            earlier experiment scripts, by stage (preprocessing, features,
