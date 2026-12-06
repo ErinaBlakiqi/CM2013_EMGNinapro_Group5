@@ -144,6 +144,7 @@ experiments/            earlier experiment scripts, by stage (preprocessing, fea
 docs/                   detailed notes per stage and the merge protocol
                         (final_pipeline_plan.md); docs/course/ = track instructions
 figures/                figures
+results/                outputs behind RESULTS.md: merged_results/ (run_pipeline.py runs per subject set and config), experiment_results/ (earlier experiment scripts), run_logs/ (terminal output of each run)
 notebooks/, src/, tests/  course notebook, helper package and tests
 ```
 
