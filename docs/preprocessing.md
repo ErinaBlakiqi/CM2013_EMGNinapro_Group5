@@ -83,8 +83,6 @@ The team will report all compared configurations, including
 unsuccessful experiments, and will not expand the comparison budget
 without documenting and justifying the change.
 
-cat >> RESULTS.md <<'EOF'
-
 ## Iteration 3 — Expanded development dataset (S1–S10): identity baseline
 
 **Purpose.** Re-evaluate the original identity-preprocessing baseline on a larger
@@ -344,7 +342,7 @@ differences between gestures within a subject.
 is divided by its RMS over all samples of that subject's calibration
 repetition (repetition 1 of all 12 gestures). No other subject and no labels
 are used. Deployment implication: a new user performs each gesture once as a
-calibration session before use.
+calibration session before use. In our offline evaluation this calibration is simulated: in DB1 the ten repetitions of each gesture are recorded back to back, so repetition 1 of later gestures occurs during the session, not before it.
 
 **Evaluation:** S1–S10, 50 baseline features, default Random Forest,
 `select="none"`, seed 0, both modes. Repetition-1 windows are removed from
