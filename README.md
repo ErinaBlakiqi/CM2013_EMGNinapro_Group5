@@ -28,15 +28,24 @@ computed the same way.
 
 ## Setup
 
-Python 3.11, from the repository root:
+Python 3.11 (all reported numbers were produced with Python 3.11.9):
 
 ```bash
+git clone https://github.com/ErinaBlakiqi/CM2013_EMGNinapro_Group5.git
+cd CM2013_EMGNinapro_Group5
 python -m venv .venv
 source .venv/bin/activate            # Windows: .venv\Scripts\activate
 pip install -r requirements-lock.txt
 ```
 
 The lock file pins the exact versions used for all reported numbers.
+
+Tests (the track's smoke test and the adapter's contract tests):
+
+```bash
+pip install pytest
+pytest -q tests
+```
 
 ## Data
 
@@ -74,6 +83,10 @@ development subjects. `--data-dir` changes the data folder (default `~/cm2013_da
 Results are written to `~/cm2013_data/merged_results/S<first>-S<last>/<config>/`:
 `summary.json` (all metrics, config, subjects, calibration setting, git commit),
 `per_subject.csv`, `confusion_<mode>.csv/.png`, `per_class_<mode>.csv`.
+
+Our own outputs of these runs are committed in `results/merged_results/` (and the terminal
+output in `results/run_logs/`), so a re-run can be compared file by file. Differences in the
+last digits across machines are normal; anything smaller than the spread across subjects is noise.
 
 **Hold-out predictions** (run once, after `EXPECTED_SCORE.md` is committed):
 
