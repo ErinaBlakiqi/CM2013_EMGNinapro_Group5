@@ -1,5 +1,3 @@
-For your EMG track, the professor specifically rewards controlled experiments, comparisons in both evaluation modes, subject-level variability, at least one unsuccessful alternative, and an explanation of the cross-subject performance gap.
-
 What we now know for certain
 According to the professor's HOLDOUT_EVALUATION.md:
 Requirement	Official instruction
