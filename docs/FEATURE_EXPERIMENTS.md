@@ -1,3 +1,5 @@
+**Covers:** feature extraction and feature selection (RMS ablation, IQR, relative RMS) without calibration: RESULTS.md rows 2a, 5a and 5b. The same features retested on top of P3 are in RESULTS.md rows 15 and 16.
+
 # Feature experiments — Iteration 2 (S1–S5)
 
 The following feature experiments were carried out as part of Iteration 2 and verified

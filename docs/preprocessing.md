@@ -1,3 +1,7 @@
+# Preprocessing log
+
+**Covers:** the preprocessing stage on the development subjects: moving-average smoothing, amplitude diagnostics, per-window normalization (P1, P2), per-subject calibration (P3) and the spectrum check. These correspond to RESULTS.md rows 2, 3, 4, 6, 8, 9 and 10. The iteration numbers in the headings below are the team's working numbers, not RESULTS.md row numbers. The seed noise floor (row 7) is recorded only in RESULTS.md.
+
 What we now know for certain
 According to the professor's HOLDOUT_EVALUATION.md:
 Requirement	Official instruction
