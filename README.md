@@ -1,4 +1,4 @@
-# EMG gesture recognition — Ninapro DB1 (CM2013 capstone, Group 5)
+# EMG gesture recognition — Ninapro DB1 (CM2013 capstone, Group T5)
 
 Classifies 12 finger gestures (Ninapro DB1, exercise E1) from 10-channel surface-EMG
 envelopes at 100 Hz, evaluated in both required modes: **within-subject**
