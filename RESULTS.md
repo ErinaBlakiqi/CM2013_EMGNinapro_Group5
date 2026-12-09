@@ -21,6 +21,7 @@
 **Split unit:** `subject` for new-subject evaluation; `repetition` for within-subject evaluation ·
 **Primary metric:** `macro-F1` ·
 **Evaluation mode(s):** `within-subject + new-subject`
+
 **Other logs** (details behind the rows below):
 - [docs/preprocessing.md](docs/preprocessing.md): preprocessing stage: smoothing, amplitude diagnostics, P1/P2, P3 calibration and the spectrum check (rows 2, 3, 4, 6, 8, 9, 10).
 - [docs/FEATURE_EXPERIMENTS.md](docs/FEATURE_EXPERIMENTS.md): feature extraction and feature selection stage: RMS ablation, IQR, relative RMS (rows 2a, 5a, 5b); summary table in [docs/FEATURE_RESULTS_SUMMARY.md](docs/FEATURE_RESULTS_SUMMARY.md).
